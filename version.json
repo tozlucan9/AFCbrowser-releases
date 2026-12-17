@@ -1,11 +1,12 @@
 {
-    "name":  "AFCBrowser",
-    "version":  "5.2.0",
-    "releaseDate":  "2026-12-17",
-    "downloadUrl":  "https://github.com/tozlucan9/afcbrowser-releases/releases/download/v5.2.0/AFCBrowser-Setup.exe",
-    "changelog":  "v5.2.0: 5 yeni koyu tema (Gece YarÄ±sÄ±, Obsidyen, Nebula, Gece OrmanÄ±, Grafit); tamamen yenilenen tema uyumlu kurulum/kaldÄ±rma sihirbazÄ± (adÄ±m adÄ±m Ã¶zelleÅŸtirme, koyu/aÃ§Ä±k tema canlÄ± Ã¶nizleme, veri koruyarak veya tam kaldÄ±rma); ilk aÃ§Ä±lÄ±ÅŸta Google giriÅŸ ekranÄ± + Atla butonu; hÄ±zlÄ± (delta) gÃ¼ncelleme sistemi â€” aynÄ± Electron sÃ¼rÃ¼mÃ¼nde yalnÄ±zca app.asar indirilir (~1-3 MB); kod obfuscation + Electron fuses korumasÄ±; ayarlar 5 ana gruba sadeleÅŸtirildi; LRU Ã§eviri Ã¶nbelleÄŸi, atomik ayar kaydÄ±, gÃ¼venli webview Ã§alÄ±ÅŸtÄ±rma ve bellek/CPU iyileÅŸtirmeleri.",
-    "runtimeVersion":  "45.8.0",
-    "appAsarUrl":  "https://github.com/tozlucan9/afcbrowser-releases/releases/download/v5.2.0/app-5.2.0.asar",
-    "appAsarSha256":  "2702ab6b595275d490c3d6c7ae0b0f985e75b24bf6b95888c0ea451fba1ee42a",
-    "appAsarSize":  1117025
+  "name": "AFCBrowser",
+  "version": "5.2.0",
+  "releaseDate": "2026-12-17",
+  "downloadUrl": "https://github.com/tozlucan9/afcbrowser-releases/releases/download/v5.2.0/AFCBrowser-Setup.exe",
+  "sha256": "684c9a877f9823339ce831b3e67917151d4db7200548b9803cfe43b42daf5543",
+  "changelog": "v5.2.0: 5 yeni koyu tema (Gece Yarısı, Obsidyen, Nebula, Gece Ormanı, Grafit); tamamen yenilenen tema uyumlu kurulum/kaldırma sihirbazı (adım adım özelleştirme, koyu/açık tema canlı önizleme, veri koruyarak veya tam kaldırma); ilk açılışta Google giriş ekranı + Atla butonu; hızlı (delta) güncelleme sistemi — aynı Electron sürümünde yalnızca app.asar indirilir (~1-3 MB); kod obfuscation + Electron fuses koruması; ayarlar 5 ana gruba sadeleştirildi; LRU çeviri önbelleği, atomik ayar kaydı, güvenli webview çalıştırma ve bellek/CPU iyileştirmeleri.",
+  "runtimeVersion": "45.8.0",
+  "appAsarUrl": "https://github.com/tozlucan9/afcbrowser-releases/releases/download/v5.2.0/app-5.2.0.asar",
+  "appAsarSha256": "2702ab6b595275d490c3d6c7ae0b0f985e75b24bf6b95888c0ea451fba1ee42a",
+  "appAsarSize": 1117025
 }
