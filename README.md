@@ -41,7 +41,7 @@ AFCBrowser is an independent, non-profit hobby browser designed to eliminate clu
 
 *(You can also check for updates anytime directly inside the browser via **Settings > About**.)*
 
-* **VirusTotal:** [Scan Report][(https://virustotal.com](https://www.virustotal.com/gui/file/684c9a877f9823339ce831b3e67917151d4db7200548b9803cfe43b42daf5543?nocache=1))
+* **VirusTotal:** [Scan Report For v5.2][(https://virustotal.com](https://www.virustotal.com/gui/file/684c9a877f9823339ce831b3e67917151d4db7200548b9803cfe43b42daf5543?nocache=1))
 ---
 
 ## 🛠️ Built With
