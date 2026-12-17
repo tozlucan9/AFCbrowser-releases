@@ -1,7 +1,11 @@
 {
     "name":  "AFCBrowser",
-    "version":  "5.0.3",
-    "releaseDate":  "2026-11-09",
-    "downloadUrl":  "https://github.com/tozlucan9/afcbrowser-releases/releases/download/v5.0.3/AFCBrowser-Setup.exe",
-    "changelog":  "v5.0.3: UzantÄ± popup ve ayar pencereleri uzantÄ±nÄ±n yÃ¼klÃ¼ olduÄŸu oturumda aÃ§Ä±lÄ±r; aÃ§Ä±lamama nedeni gÃ¶sterilir. EasyList alan adÄ± filtresi Ã¶nbelleÄŸi eklendi, video reklamlarÄ±nda oynatma/atlama mÃ¼dahalesi kaldÄ±rÄ±ldÄ±. KaldÄ±rÄ±cÄ± Roamingafcbrowser profilini daha uzun sÃ¼re deneyerek temizler. Chrome Web MaÄŸazasÄ± iÃ§in tutarlÄ± Chrome istemci ipuÃ§larÄ± gÃ¶nderilir."
+    "version":  "5.2.0",
+    "releaseDate":  "2026-12-17",
+    "downloadUrl":  "https://github.com/tozlucan9/afcbrowser-releases/releases/download/v5.2.0/AFCBrowser-Setup.exe",
+    "changelog":  "v5.2.0: 5 yeni koyu tema (Gece YarÄ±sÄ±, Obsidyen, Nebula, Gece OrmanÄ±, Grafit); tamamen yenilenen tema uyumlu kurulum/kaldÄ±rma sihirbazÄ± (adÄ±m adÄ±m Ã¶zelleÅŸtirme, koyu/aÃ§Ä±k tema canlÄ± Ã¶nizleme, veri koruyarak veya tam kaldÄ±rma); ilk aÃ§Ä±lÄ±ÅŸta Google giriÅŸ ekranÄ± + Atla butonu; hÄ±zlÄ± (delta) gÃ¼ncelleme sistemi â€” aynÄ± Electron sÃ¼rÃ¼mÃ¼nde yalnÄ±zca app.asar indirilir (~1-3 MB); kod obfuscation + Electron fuses korumasÄ±; ayarlar 5 ana gruba sadeleÅŸtirildi; LRU Ã§eviri Ã¶nbelleÄŸi, atomik ayar kaydÄ±, gÃ¼venli webview Ã§alÄ±ÅŸtÄ±rma ve bellek/CPU iyileÅŸtirmeleri.",
+    "runtimeVersion":  "45.8.0",
+    "appAsarUrl":  "https://github.com/tozlucan9/afcbrowser-releases/releases/download/v5.2.0/app-5.2.0.asar",
+    "appAsarSha256":  "2702ab6b595275d490c3d6c7ae0b0f985e75b24bf6b95888c0ea451fba1ee42a",
+    "appAsarSize":  1117025
 }
