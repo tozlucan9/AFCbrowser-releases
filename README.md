@@ -1,49 +1,48 @@
 🌸 AFCBrowser
 
-Hafif, pastel temalı ve tam donanımlı modern masaüstü web tarayıcısı.
-AFCBrowser; gereksiz karmaşadan arındırılmış, göz yormayan pastel renk paletleriyle tasarlanmış ve günlük kullanım için ihtiyaç duyulan tüm araçları tek çatı altında toplayan bağımsız bir tarayıcı projesidir.
-🖼️ Buraya tarayıcının ana ekran görüntüsünü ekleyebilirsiniz (![AFCBrowser Ana Ekran](ekran-goruntusu.png))
+A lightweight, pastel-themed, and full-featured modern desktop web browser.
+AFCBrowser is an independent, non-profit hobby browser designed to eliminate clutter and eye strain. Built with soft pastel color palettes and packed with everyday productivity tools, it brings a calm, fast, and customizable browsing experience to your desktop.
 
-✨ Öne Çıkan Özellikler
+✨ Key Features
 
 
-🎨 Tasarım ve Kişiselleştirme
+🎨 Design & Customization
 
-• 14 Farklı Pastel Tema: Sakura & Mint, Matcha & Vanilya, Gece Yarısı, Obsidyen ve Nebula gibi özenle seçilmiş açık ve koyu temalar.
-• Esnek Sekme Düzeni: Dikey kenar çubuğu (Vertical Tabs) veya klasik yatay sekme görünümü arasında tek tıkla geçiş.
-• Akıllı Koyu Mod & Gece Kalkanı: Web sitelerini bozmadan koyu temaya çevirme ve göz yorgunluğunu önleyen mavi ışık filtresi.
-• Özelleştirilebilir Arayüz: Kart köşe yuvarlaklığı, yazı tipi seçimi ve üst çubuk simge yönetimi.
+• 14 Curated Pastel Themes: Switch between soothing light and dark themes such as Sakura & Mint, Peach Sorbet, Midnight, Obsidian, and Nebula.
+• Flexible Tab Layouts: Toggle seamlessly between a modern Vertical Sidebar and classic horizontal top tabs.
+• Smart Dark Mode & Night Shield: Force dark mode on bright websites without breaking media, paired with a built-in blue light filter for late-night browsing.
+• Customizable UI: Adjust corner roundness, UI fonts, and top toolbar shortcuts to match your style.
 
-🚀 Üretkenlik ve Çoklu Görev
+🚀 Productivity & Multitasking
 
-• Çalışma Alanları (Workspaces): Kişisel, İş & Odak ve Araştırma alanları arasında geçiş yapın. Her çalışma alanı oturum ve uzantı verilerini kendi içinde izole tutar.
-• Yan Panel Uygulamaları: WhatsApp, Spotify, ChatGPT, Gemini, YT Music ve X gibi uygulamalara sekmelerinizden ayrılmadan yan panelden erişin.
-• Bölünmüş Ekran (Split View): İki farklı web sayfasını tek pencerede yan yana açarak çalışın.
-• Dahili Araçlar: Tek tıkla sayfa çevirisi, hızlı not alma aracı, ekran görüntüsü kırpma, okuma modu ve QR kod ile paylaşım.
+• Isolated Workspaces: Switch between Personal, Work & Focus, and Research workspaces. Each workspace keeps its session data and extension storage completely separate.
+• Sidebar Web Apps: Access WhatsApp, Spotify, ChatGPT, Gemini, YT Music, and X right from the side panel without leaving your active tab.
+• Split View: Open and interact with two web pages side-by-side in a single window.
+• Built-in Utilities: One-click page translation, quick notes, region screenshot capture, Reader Mode, and instant QR code sharing.
 
-🛡️ Gizlilik ve Performans
+🛡️ Privacy & Performance
 
-• AFC Kalkan: Dahili reklam ve izleyici engelleyici ile daha temiz ve hızlı bir gezinti deneyimi.
-• Gelişmiş Gizlilik: Otomatik HTTPS yükseltme, WebRTC yerel IP sızıntı koruması, Do Not Track / GPC desteği ve çıkışta geçmişi otomatik temizleme.
-• Bellek Tasarrufu (Memory Saver): Pasif sekmeleri otomatik uyutarak RAM kullanımını minimumda tutar.
+• AFC Shield: Built-in ad and tracker blocker for a cleaner, faster, and distraction-free web.
+• Enhanced Privacy: Automatic HTTPS upgrades, WebRTC local IP leak protection, Do Not Track / GPC headers, and optional auto-clear history on exit.
+• Memory Saver: Automatically puts inactive tabs to sleep to keep RAM usage low.
 
-🧩 Uzantılar ve Kolay Geçiş
+🧩 Extensions & Easy Migration
 
-• Chrome Web Mağazası Desteği: Sevdiğiniz Chrome uzantılarını tek tıkla kurun veya klasörden yükleyin.
-• Tek Tıkla Veri Aktarımı: Chrome, Edge, Brave, Firefox ve Opera'daki yer imlerinizi, geçmişinizi ve hızlı erişim kısayollarınızı otomatik algılayıp içeri aktarın.
+• Chrome Web Store Support: Install your favorite Chrome extensions with one click or load unpacked extensions from a local folder.
+• One-Click Data Import: Automatically detect and import bookmarks, history, and speed dials from Chrome, Edge, Brave, Firefox, and Opera.
 
-📥 Kurulum
+📥 Installation
 
-1. Sağ taraftaki Releases bölümüne gidin.
-2. En güncel sürümün kurulum dosyasını (.exe) indirin.
-3. Kurulumu tamamlayın ve tarayıcıyı başlatın.
-(Tarayıcı içindeki Ayarlar > Hakkında bölümünden güncellemeleri tek tıkla denetleyebilirsiniz.)
+1. Head over to the Releases section on the right side of this repository.
+2. Download the latest installer (.exe).
+3. Run the installer and launch AFCBrowser.
+(You can also check for updates anytime directly inside the browser via Settings > About.)
 
-🛠️ Teknik Altyapı
+🛠️ Built With
 
-• Motor: Chromium 156 & V8
-• Çatı: Electron
+• Engine: Chromium 156 & V8
+• Framework: Electron
 
-🤝 Geri Bildirim ve Katkı
+🤝 Feedback & Support
 
-Bu proje tamamen hobi ve kişisel geliştirme amacıyla, kâr amacı güdülmeden geliştirilmektedir. Karşılaştığınız hataları veya önerilerinizi Issues sekmesinden paylaşabilirsiniz.
+This project is developed solo purely as a passion project with no commercial intent. If you run into any bugs or have feature ideas, feel free to open an issue in the Issues tab!
